@@ -1,6 +1,6 @@
 # Transformer Bracket Classification
 
-An academic Machine Learning 2 project investigating whether compact Transformers can recognize correctly nested brackets and generalize to longer sequences.
+An academic Machine Learning project investigating whether compact Transformers can recognize correctly nested brackets and generalize to longer sequences.
 
 ## Overview
 
@@ -88,7 +88,3 @@ python createTests.py
 ```
 
 Training and evaluation support CUDA when available, otherwise CPU. Run commands from the repository root. Results from retraining may differ from the supplied checkpoint.
-
-## Author and context
-
-Martin Demovič — academic Machine Learning 2 project. See `report.pdf` for the experimental process, debugging and limitations.
